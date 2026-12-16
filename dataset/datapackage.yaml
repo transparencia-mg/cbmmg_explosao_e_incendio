@@ -2,8 +2,7 @@ name: cbmmg_explosao_e_incendio
 owner_org: corpo-de-bombeiros-militar-do-estado-de-minas-gerais
 profile: data-package
 resources:
-  - description: Insira a descrição/explicação detalhada deste recurso.
-    dialect:
+  - dialect:
       delimiter: ;
     encoding: utf-8-sig
     format: csv
@@ -32,5 +31,5 @@ resources:
         - name: quantidade_ocorrencias
           type: integer
     scheme: file
-    title: Insira um título humanamente legível para este recurso.
-title: Cbmmg_explosao_e_incendio
+    title: Explosão e Incêndio
+title: Explosão e Incêndio
