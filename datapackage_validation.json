@@ -1,10 +1,11 @@
 {
   "version": "4.16.6",
-  "time": 1.291,
+  "time": 1.966,
   "errors": [],
   "tasks": [
     {
       "resource": {
+        "description": "Insira a descrição/explicação detalhada deste recurso.",
         "dialect": {
           "delimiter": ";"
         },
@@ -55,7 +56,7 @@
           ]
         },
         "scheme": "file",
-        "title": "Explosão e Incêndio",
+        "title": "Insira um título humanamente legível para este recurso.",
         "stats": {
           "hash": "68ef573ea0400b8bf30d77ca4ebcb8e4",
           "bytes": 12849243,
@@ -63,7 +64,7 @@
           "rows": 120551
         }
       },
-      "time": 1.285,
+      "time": 1.957,
       "scope": [
         "hash-count-error",
         "byte-count-error",
