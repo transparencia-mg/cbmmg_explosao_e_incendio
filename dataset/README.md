@@ -1,5 +1,6 @@
 Este conjunto de dados traz a quantidade de registros de ocorrências de explosão e incêndio atendidas pelo CBMMG desde janeiro de 2018, atualizada mensalmente. As ocorrências estão agregadas por ano, mês, natureza, município e Unidade do CBMMG. O conjunto abrange as seguintes classes de naturezas da [Diretriz Integrada de Ações e Operações (DIAO)](https://diao.sids.mg.gov.br/ii-tipicas-bm):
 
+
 | Classe | Descrição |
 |--------|-----------|
 | O01 | Explosão |
